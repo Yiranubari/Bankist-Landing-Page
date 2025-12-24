@@ -66,10 +66,6 @@ Bankist-Landing-Page/
     └── ... (other images)
 ```
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details (Note: A LICENSE.md file is not currently in the repository, but this is a common placeholder).
-
 ## Contact
 
 If you have any questions or suggestions, please feel free to contact the repository owner.
